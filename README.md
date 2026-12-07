@@ -21,14 +21,14 @@ This repository holds the **downloads** (see [Releases](../../releases)). The so
 
 ## Downloads
 
-Early releases: please try them and report what you find in [Issues](../../issues).
+Please try them and report what you find in [Issues](../../issues).
 
 | Platform | Get it | Status |
 |---|---|---|
-| **macOS** (macOS 14 or newer) | the `.dmg` in the latest [`macos-v*` release](../../releases) | Signed and notarised by Apple. |
-| **Windows 11** | the `Setup.exe` in the latest `windows-v*` release | Coming soon. |
-| **Android** | the `.apk` in the latest `android-v*` release | Coming soon. |
-| **iPhone and iPad** | TestFlight | Coming soon. |
+| **macOS** (macOS 14 or newer) | [1.2.1 (60) DMG](https://github.com/jeromeof/PragmaticAudioLossless-releases/releases/download/macos-v1.2.1/Pragmatic-Audio-Lossless-1.2.1-60.dmg) · [release notes](../../releases/tag/macos-v1.2.1) | Signed and notarised by Apple. |
+| **Windows 11** | [Microsoft Store](https://apps.microsoft.com/detail/9PK1B5SLVVF7) | Plays to AirPlay, DLNA and Cast; capturing other apps is Mac only. |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.pragmaticaudio.pragmatic_audio_lossless) | |
+| **iPhone and iPad** | [App Store](https://apps.apple.com/app/id6822715398) | |
 
 ### Installing on macOS
 
